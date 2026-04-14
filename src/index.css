@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Space+Grotesk:wght@300;400;500;600;700&family=Caveat:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-handwriting: "Caveat", cursive;
+}
+
+@layer base {
+  :root {
+    /* Default to Tropical */
+    --color-primary: #2d6a4f;
+    --color-primary-light: #40916c;
+    --color-secondary: #d8f3dc;
+    --color-background: #fbfdf9;
+    --color-surface: #ffffff;
+    --color-text: #1b4332;
+    --color-text-muted: #52796f;
+    --color-accent: #f4a261;
+    --radius-base: 1rem;
+    --font-heading: var(--font-serif);
+    --font-body: var(--font-sans);
+  }
+
+  .theme-tropical {
+    --color-primary: #2d6a4f;
+    --color-primary-light: #40916c;
+    --color-secondary: #d8f3dc;
+    --color-background: #fbfdf9;
+    --color-surface: #ffffff;
+    --color-text: #1b4332;
+    --color-text-muted: #52796f;
+    --color-accent: #e76f51;
+    --radius-base: 1.5rem;
+    --font-heading: var(--font-serif);
+    --font-body: var(--font-sans);
+  }
+
+  .theme-luxury {
+    --color-primary: #d4af37;
+    --color-primary-light: #f3e5ab;
+    --color-secondary: #1a1a1a;
+    --color-background: #0a0a0a;
+    --color-surface: #141414;
+    --color-text: #f5f5f5;
+    --color-text-muted: #a3a3a3;
+    --color-accent: #d4af37;
+    --radius-base: 0px;
+    --font-heading: var(--font-serif);
+    --font-body: var(--font-sans);
+  }
+
+  .theme-scandi {
+    --color-primary: #4a5568;
+    --color-primary-light: #718096;
+    --color-secondary: #e2e8f0;
+    --color-background: #f7fafc;
+    --color-surface: #ffffff;
+    --color-text: #1a202c;
+    --color-text-muted: #718096;
+    --color-accent: #3182ce;
+    --radius-base: 0.5rem;
+    --font-heading: var(--font-display);
+    --font-body: var(--font-sans);
+  }
+
+  .theme-bento {
+    --color-primary: #2D5A27;
+    --color-primary-light: #3a7533;
+    --color-secondary: #E8EDE4;
+    --color-background: #F4F7F2;
+    --color-surface: #FFFFFF;
+    --color-text: #1B3022;
+    --color-text-muted: #666666;
+    --color-accent: #E9C46A;
+    --radius-base: 20px;
+    --font-heading: "Georgia", serif;
+    --font-body: "Helvetica Neue", Arial, sans-serif;
+  }
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
